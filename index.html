@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="EJ Performance automotive repair, maintenance and performance upgrades. Request a quote for your vehicle."
+    />
+    <title>EJ Performance | Automotive Repair & Performance</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="language" id="spanish-banner" hidden>Hablamos Español</div>
+    <header class="header">
+      <div class="container nav-wrap">
+        <a class="logo" href="#home"
+          ><strong>EJ</strong> PERFORMANCE<small
+            >AUTOMOTIVE & PERFORMANCE</small
+          ></a
+        ><button
+          class="menu-toggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          ☰
+        </button>
+        <nav id="nav">
+          <a href="#home">Home</a><a href="#services">Services</a
+          ><a href="#about">About</a><a href="#gallery">Gallery</a
+          ><a href="#reviews">Reviews</a
+          ><a class="btn" href="#contact">Get a quote</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero" id="home">
+        <div class="container">
+          <span class="eyebrow">PRECISION. POWER. PERFORMANCE.</span>
+          <h1>BUILT TO PERFORM.<br /><em>DRIVEN BY QUALITY.</em></h1>
+          <p>
+            From everyday maintenance to performance upgrades, EJ Performance is
+            here to keep your vehicle running at its best.
+          </p>
+          <div class="actions">
+            <a class="btn" data-contact="phone">Call now</a
+            ><a class="btn outline" data-contact="sms">Text us</a
+            ><a class="btn outline" href="#contact">Request a quote</a>
+          </div>
+        </div>
+      </section>
+      <div class="trust">
+        <span>✓ Honest service</span><span>✓ Quality workmanship</span
+        ><span>✓ Performance focused</span>
+      </div>
+      <section id="services" class="section container">
+        <div class="heading">
+          <span class="eyebrow">WHAT WE DO</span>
+          <h2>Our services</h2>
+          <p>From daily drivers to performance builds.</p>
+        </div>
+        <div class="grid">
+          <article class="tile">
+            <span class="number">01</span>
+            <h3>Engine repair</h3>
+            <p>Keep your engine running strong with dependable repairs.</p>
+          </article>
+          <article class="tile">
+            <span class="number">02</span>
+            <h3>Performance upgrades</h3>
+            <p>Explore upgrades for power, handling and driving enjoyment.</p>
+          </article>
+          <article class="tile">
+            <span class="number">03</span>
+            <h3>Brake service</h3>
+            <p>Maintain confident stopping power and dependable braking.</p>
+          </article>
+          <article class="tile">
+            <span class="number">04</span>
+            <h3>Vehicle diagnostics</h3>
+            <p>Identify the cause of warning lights and vehicle issues.</p>
+          </article>
+          <article class="tile">
+            <span class="number">05</span>
+            <h3>Oil & maintenance</h3>
+            <p>Routine care to keep your vehicle road-ready.</p>
+          </article>
+          <article class="tile">
+            <span class="number">06</span>
+            <h3>Suspension & steering</h3>
+            <p>Improve ride comfort and address handling concerns.</p>
+          </article>
+        </div>
+      </section>
+      <section id="about" class="section alternate">
+        <div class="container split">
+          <img
+            class="about-image"
+            src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+            alt="Illustrative automotive workshop"
+            loading="lazy"
+          />
+          <div>
+            <span class="eyebrow">THE EJ DIFFERENCE</span>
+            <h2>Passion for cars.<br />Pride in our work.</h2>
+            <p>
+              At EJ Performance, our focus is dependable automotive care, clear
+              communication and attention to detail. Whether it's your daily
+              driver or your project car, we're here to help.
+            </p>
+            <a class="btn" href="#contact">Work with us</a>
+          </div>
+        </div>
+      </section>
+      <section id="gallery" class="section container">
+        <div class="heading">
+          <span class="eyebrow">OUR PROJECTS</span>
+          <h2>Before &amp; after</h2>
+          <p>Project photos coming soon.</p>
+        </div>
+        <div class="gallery">
+          <figure>
+            <div class="photo-placeholder">Before photo</div>
+            <figcaption>BEFORE</figcaption>
+          </figure>
+          <figure>
+            <div class="photo-placeholder">After photo</div>
+            <figcaption>AFTER</figcaption>
+          </figure>
+        </div>
+        <p class="note">
+          Replace these placeholders with matching photos of a real completed
+          project.
+        </p>
+      </section>
+      <section id="reviews" class="section alternate">
+        <div class="container heading">
+          <span class="eyebrow">CUSTOMER EXPERIENCES</span>
+          <h2>Customer reviews</h2>
+          <div id="review-grid" class="grid"></div>
+          <p id="review-empty">Verified customer reviews will be added here.</p>
+          <a class="btn outline" data-contact="reviews">View Google reviews</a>
+        </div>
+      </section>
+      <section id="contact" class="section container">
+        <div class="heading">
+          <span class="eyebrow">GET BACK ON THE ROAD</span>
+          <h2>Request a quote</h2>
+          <p>Tell us about your vehicle and what you need.</p>
+        </div>
+        <div class="split contact">
+          <div>
+            <h3>Contact EJ Performance</h3>
+            <p id="business-phone">Phone coming soon</p>
+            <p id="business-address">Shop address coming soon</p>
+            <p id="business-hours">Business hours coming soon</p>
+            <p id="business-email"></p>
+            <div class="actions">
+              <a class="btn" data-contact="phone">Call now</a
+              ><a class="btn outline" data-contact="sms">Text us</a>
+            </div>
+          </div>
+          <form id="quote-form">
+            <label
+              >Full name<input
+                name="name"
+                autocomplete="name"
+                required /></label
+            ><label
+              >Phone number<input
+                name="phone"
+                type="tel"
+                autocomplete="tel"
+                required /></label
+            ><label
+              >Email (optional)<input
+                name="email"
+                type="email"
+                autocomplete="email" /></label
+            ><label
+              >Vehicle year, make &amp; model<input
+                name="vehicle"
+                required /></label
+            ><label class="wide"
+              >Service<select name="service" required>
+                <option value="">Select a service</option>
+                <option>Engine repair</option>
+                <option>Performance upgrades</option>
+                <option>Brake service</option>
+                <option>Diagnostics</option>
+                <option>Oil & maintenance</option>
+                <option>Suspension & steering</option>
+                <option>Other</option>
+              </select></label
+            ><label class="wide"
+              >Describe the issue<textarea
+                name="message"
+                rows="5"
+                required
+              ></textarea></label
+            ><button class="btn wide" type="submit">Request my quote</button>
+            <p class="note wide" id="form-status" role="status">
+              Quote delivery is not configured yet.
+            </p>
+          </form>
+        </div>
+      </section>
+      <section class="section alternate" id="location">
+        <div class="container heading">
+          <span class="eyebrow">COME VISIT US</span>
+          <h2>Find our shop</h2>
+          <div id="map" class="map">
+            Google Maps will appear when the shop address is added.
+          </div>
+          <a class="btn" data-contact="directions">Get directions</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container footer">
+        <a class="logo" href="#home"><strong>EJ</strong> PERFORMANCE</a>
+        <div class="actions">
+          <a data-contact="facebook">Facebook</a
+          ><a data-contact="instagram">Instagram</a>
+        </div>
+        <p>© <span id="year"></span> EJ Performance</p>
+      </div>
+    </footer>
+    <div class="mobile-actions">
+      <a class="btn" data-contact="phone">Call now</a
+      ><a class="btn outline" data-contact="sms">Text us</a>
+    </div>
+  </body>
+</html>
